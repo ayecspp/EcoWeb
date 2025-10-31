@@ -10,7 +10,7 @@ import Dashboard from "@/pages/Dashboard";
 import Containers from "@/pages/Containers";
 import Events from "@/pages/Events";
 import Points from "@/pages/Points";
-import Benefits from "@/pages/Benefits";
+import Pickups from "@/pages/Pickups";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -20,7 +20,7 @@ function Router() {
       <Route path="/containers" component={Containers} />
       <Route path="/events" component={Events} />
       <Route path="/points" component={Points} />
-      <Route path="/benefits" component={Benefits} />
+      <Route path="/pickups" component={Pickups} />
       <Route component={NotFound} />
     </Switch>
   );

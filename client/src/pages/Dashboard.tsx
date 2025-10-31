@@ -1,6 +1,6 @@
 import MetricCard from "@/components/MetricCard";
 import DashboardCharts from "@/components/DashboardCharts";
-import { Users, Leaf, MapPin, Calendar } from "lucide-react";
+import { Users, Leaf, MapPin, Calendar, Store } from "lucide-react";
 
 export default function Dashboard() {
   return (
@@ -10,7 +10,7 @@ export default function Dashboard() {
         <p className="text-muted-foreground mt-2">Vista general de la gestión de reciclaje municipal</p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
         <MetricCard 
           title="Usuarios Activos"
           value="1,234"
@@ -35,6 +35,12 @@ export default function Dashboard() {
           icon={Calendar}
           subtitle="Próximos"
           trend={{ value: 3, isPositive: true }}
+        />
+        <MetricCard 
+          title="Comercios Adheridos"
+          value="28"
+          icon={Store}
+          trend={{ value: 5, isPositive: true }}
         />
       </div>
 

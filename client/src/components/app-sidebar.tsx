@@ -1,4 +1,4 @@
-import { Home, Map, Calendar, Award, Gift, Settings, LogOut, Leaf } from "lucide-react";
+import { Home, Map, Calendar, Award, Package, Settings, LogOut, Leaf } from "lucide-react";
 import { Link, useLocation } from "wouter";
 import {
   Sidebar,
@@ -34,13 +34,10 @@ const municipalItems = [
     url: "/points",
     icon: Award,
   },
-];
-
-const commerceItems = [
   {
-    title: "Beneficios",
-    url: "/benefits",
-    icon: Gift,
+    title: "Retiros",
+    url: "/pickups",
+    icon: Package,
   },
 ];
 
@@ -66,24 +63,6 @@ export function AppSidebar() {
           <SidebarGroupContent>
             <SidebarMenu>
               {municipalItems.map((item) => (
-                <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton asChild isActive={location === item.url}>
-                    <Link href={item.url} data-testid={`link-${item.title.toLowerCase()}`}>
-                      <item.icon className="h-5 w-5" />
-                      <span>{item.title}</span>
-                    </Link>
-                  </SidebarMenuButton>
-                </SidebarMenuItem>
-              ))}
-            </SidebarMenu>
-          </SidebarGroupContent>
-        </SidebarGroup>
-        
-        <SidebarGroup>
-          <SidebarGroupLabel>Comercios</SidebarGroupLabel>
-          <SidebarGroupContent>
-            <SidebarMenu>
-              {commerceItems.map((item) => (
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton asChild isActive={location === item.url}>
                     <Link href={item.url} data-testid={`link-${item.title.toLowerCase()}`}>
